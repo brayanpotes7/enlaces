@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tus Redes Sociales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 50%, #fcb045 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        .profile {
+            margin: 30px 0;
+        }
+        
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .profile-name {
+            font-size: 24px;
+            margin: 15px 0 5px;
+            font-weight: 600;
+        }
+        
+        .profile-bio {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .links {
+            width: 100%;
+            margin-bottom: 40px;
+        }
+        
+        .link-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .link-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+            box-shadow: 0 7px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .link-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 20px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .link-text {
+            text-align: left;
+            flex: 1;
+        }
+        
+        .link-title {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 3px;
+        }
+        
+        .link-desc {
+            font-size: 13px;
+            opacity: 0.8;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+        
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+        
+        .instructions {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            text-align: left;
+            font-size: 14px;
+        }
+        
+        .instructions h3 {
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .instructions ol {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 600px) {
+            .profile-img {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .profile-name {
+                font-size: 22px;
+            }
+            
+            .link-item {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="https://images.placeholders.dev/?width=200&height=200&text=Tu+Foto" alt="Foto de perfil" class="profile-img" id="profileImage">
+            <h1 class="profile-name" id="profileName">Tu Nombre</h1>
+            <p class="profile-bio" id="profileBio">Una breve descripción sobre ti y lo que encuentran en tus redes</p>
+        </div>
+        
+        <div class="links">
+            <div class="link-item" onclick="window.open('https://onlyfans.com', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">OnlyFans</div>
+                    <div class="link-desc">Contenido exclusivo y personalizado</div>
+                </div>
+            </div>
+            
+            <div class="link-item" onclick="window.open('https://twitter.com', '_blank')">
+                <div class="link-icon">
+                    <i class="fab fa-twitter"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">Twitter (X)</div>
+                    <div class="link-desc">Sígueme para updates diarios</div>
+                </div>
+            </div>
+            
+            <div class="link-item" onclick="window.open('https://snapchat.com', '_blank')">
+                <div class="link-icon">
+                    <i class="fab fa-snapchat-ghost"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">Snapchat</div>
+                    <div class="link-desc">Contenido diario y behind the scenes</div>
+                </div>
+            </div>
+            
+            <div class="link-item" onclick="window.open('https://instagram.com', '_blank')">
+                <div class="link-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">Instagram</div>
+                    <div class="link-desc">Fotos y videos exclusivos</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="social-icons">
+            <div class="social-icon" onclick="window.open('https://onlyfans.com', '_blank')">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div class="social-icon" onclick="window.open('https://twitter.com', '_blank')">
+                <i class="fab fa-twitter"></i>
+            </div>
+            <div class="social-icon" onclick="window.open('https://snapchat.com', '_blank')">
+                <i class="fab fa-snapchat-ghost"></i>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>¿Cómo personalizar esta página?</h3>
+            <ol>
+                <li>Reemplaza "https://onlyfans.com", "https://twitter.com", etc. con tus enlaces reales (busca en el código donde aparecen estas URLs)</li>
+                <li>Cambia "Tu Nombre" por tu nombre real o artístico</li>
+                <li>Modifica la descripción con tu propia información</li>
+                <li>Para cambiar la foto, sube una imagen a <a href="https://postimages.org/" style="color: #fff;">postimages.org</a> y pega el enlace en el código</li>
+                <li>Guarda estos cambios y sube el archivo a GitHub Pages, Netlify o Vercel (gratis para siempre)</li>
+            </ol>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2023 - Todos los derechos reservados
+    </footer>
+
+    <script>
+        // Personalización - Cambia estos valores por los tuyos
+        const config = {
+            profileImage: 'https://images.placeholders.dev/?width=200&height=200&text=Tu+Foto', // URL de tu foto
+            name: 'Tu Nombre', // Tu nombre
+            bio: 'Una breve descripción sobre ti y lo que encuentran en tus redes', // Tu descripción
+            links: {
+                onlyfans: 'https://onlyfans.com', // Tu enlace de OnlyFans
+                twitter: 'https://twitter.com', // Tu enlace de Twitter
+                snapchat: 'https://snapchat.com', // Tu enlace de Snapchat
+                instagram: 'https://instagram.com' // Tu enlace de Instagram
+            }
+        };
+        
+        // Aplicar la configuración
+        document.getElementById('profileImage').src = config.profileImage;
+        document.getElementById('profileName').textContent = config.name;
+        document.getElementById('profileBio').textContent = config.bio;
+        
+        // Puedes agregar más personalización aquí si necesitas
+    </script>
+</body>
+</html>
